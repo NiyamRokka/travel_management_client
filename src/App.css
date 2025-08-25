@@ -1,4 +1,5 @@
 @import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 *{
   box-sizing: border-box;
@@ -10,5 +11,9 @@
   margin: 0 auto;
   height: 100vh;
   min-height: 100vh;
-  font-family: 'Roboto' sans-serif;
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 40;
+  font-variation-settings:
+    "wdth" 100;
 }

@@ -1,3 +1,4 @@
+import { Link } from "react-router";
 import LoginForm from "../components/forms/login.form";
 
 const Login = () => {
@@ -15,7 +16,9 @@ const Login = () => {
         <div className="mt-4">
           <p className="text-[14px] text-center">
             Don&apos;t have an account ?{" "}
+            <Link to={'/signup'}>
             <span className="text-emerald-500">Sign Up</span>
+            </Link>
           </p>
         </div>
       </div>

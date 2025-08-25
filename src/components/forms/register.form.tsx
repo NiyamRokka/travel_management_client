@@ -45,7 +45,7 @@ const RegisterForm = () => {
     return (
         <div>
             <form onSubmit={handleSubmit(onSubmit)}>
-                <div className="mt-6 flex flex-col gap-4">
+                <div className="mt-6 flex flex-col gap-2">
                     <div className="grid md:grid-cols-2 gap-4">
                         <Input
                             label="First Name"
@@ -115,7 +115,7 @@ const RegisterForm = () => {
 
                     />
 
-
+                     <div className="grid md:grid-cols-2 gap-4">
                     {/* phone */}
                     <Input
                         label="Phone"
@@ -139,6 +139,7 @@ const RegisterForm = () => {
                     
 
                     />
+                    </div>
 
 
 

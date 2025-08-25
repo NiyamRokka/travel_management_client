@@ -37,7 +37,7 @@ const Input: React.FC<IProps> = ({
       </div>
       <input
       {...register(name)}
-        className={`text-gray-900 placeholder:text-gray-400 border px-2 py-3.5 rounded-md focus:outline-emerald-400 ${error?'focus:outline-red-500 border-red-500':'border-emerald-200 focus:outline-emerald-500'} `}
+        className={`text-gray-900 placeholder:text-gray-400 border px-2 py-2 rounded-md focus:outline-emerald-400 ${error?'focus:outline-red-500 border-red-500':'border-emerald-200 focus:outline-emerald-500'} `}
         placeholder={placeholder}
         id={id}
         type={type}
